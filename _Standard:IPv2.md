@@ -22,7 +22,7 @@ Best effort is used by default. Unless there is a lot of congestion, packet is l
 | --- | --- | --- | --- |
 | 0 (Default) | Best effort | Tries to deliver the packet as best as possible | N/A|
 | 46 | Expedited forwarding | Delivers the packet as fast as possible | N/A |
-| 10 | Priority Latency | Focuses on low latency. Will drop is latency is high. Expedited forwarding packets have higher precedence over Priority Best effort | Low |
+| 10 | Priority Latency | Focuses on low latency. Will drop if latency is high. Expedited forwarding packets have higher precedence over Priority Best effort | Low |
 | 12 | Priority Through| Focuses on delivery. Does not drop but  Expedited forwarding has precedence | Medium |
 | 18 | Immediate Latency | Focuses on low latency. Will drop is latency is high. Priority packets have higher precedence over Immediate and Best effort | Low
 | 20 | Immediate Through | Focuses on delivery. Does not drop but Priority and Expedited forwarding has precedence | Medium |
