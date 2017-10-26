@@ -10,3 +10,4 @@
 * [UDP](https://github.com/InZernetTechnologies/IPv2/wiki/_Standard:Protocols:UDP)
 * TCP
 * ICMP
+* [RIP](https://github.com/InZernetTechnologies/IPv2/wiki/_Standard:Protocols:RIP)
