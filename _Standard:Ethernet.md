@@ -23,6 +23,7 @@ Here are the following Types allowed for the 'Type' field
 
 | Code| Description |
 | --- | --- |
+| 31 | Routing Information Protocol |
 | 2048 | InZernet Protocol Version 2 |
 | 2054 | ARP |
 
